@@ -1,0 +1,20 @@
+# Large video files (hosted on YouTube instead)
+assets/HeroSection/*.mp4
+assets/HeroSection/*.mov
+assets/HeroSection/*.avi
+assets/HeroSection/*.webm
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-*
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
