@@ -1112,14 +1112,6 @@ p {
   position: relative;
 }
 
-.pain-icon::after {
-  content: '❌';
-  position: absolute;
-  top: -5px;
-  right: -5px;
-  font-size: 1.25rem;
-}
-
 .pain-card h4 {
   color: var(--text-dark);
   margin-bottom: var(--space-xs);
